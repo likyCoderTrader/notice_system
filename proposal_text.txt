@@ -1,0 +1,151 @@
+PROJECT PROPOSAL 
+Project Title 
+Village NoƟce System 
+Student Name 
+Namubiru Hairat 
+Course Name 
+CerƟﬁcate in SoŌware Development with ArƟﬁcial Intelligence 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 1. Project Overview 
+The Village NoƟce System is a web-based applicaƟon designed to improve communicaƟon 
+between village leaders and residents. 
+In many villages, important informaƟon is shared through word of mouth, which oŌen fails to 
+reach all residents. This system provides a centralized plaƞorm where announcements can be 
+posted and accessed by all villagers at any Ɵme. 
+The system ensures that informaƟon is delivered eﬃciently and reaches everyone regardless of 
+their locaƟon. 
+2. Problem Statement  
+In the village, important announcements made by the local leader do not reach all residents, 
+especially those living far from the main road. 
+InformaƟon is passed through a few individuals, and those who are not directly contacted oŌen 
+receive it late or not at all. This causes villagers to miss important meeƟngs, deadlines, and 
+community acƟviƟes. 
+3. Proposed SoluƟon  
+The system provides a plaƞorm where the village leader can post announcements once, and all 
+registered villagers can access them. 
+The system will: 
+Allow leaders to post noƟces 
+Store all noƟces in a database 
+NoƟfy users when new noƟces are posted 
+Allow villagers to view noƟces anyƟme 
+This ensures that all villagers receive the same informaƟon at the same Ɵme without relying on 
+word-of-mouth communicaƟon. 
+4. ObjecƟves 
+Main ObjecƟve 
+To develop a system that ensures all villagers receive noƟces on Ɵme. 
+Speciﬁc ObjecƟves To create a plaƞorm for posƟng village noƟces 
+To noƟfy users about new noƟces 
+To allow villagers to view noƟces anyƟme 
+To improve communicaƟon within the village 
+5. Scope of the Project 
+The system will focus on: 
+PosƟng noƟces 
+Viewing noƟces 
+NoƟfying users 
+The system will involve two users: 
+Admin (Village Leader) – posts noƟces 
+Users (Villagers) – view noƟces 
+The system will not include advanced features such as SMS integraƟon but will focus on web-
+based noƟﬁcaƟons. 
+6. Methodology 
+The project will be developed using the following steps: 
+Requirement Analysis 
+System Design 
+ImplementaƟon using PHP and MySQL 
+TesƟng 
+Deployment 
+7. Tools and Technologies 
+PHP – backend development 
+MySQL – data storage 
+HTML – structure 
+CSS – design XAMPP – local server 
+Visual Studio Code – development environment 
+8. Expected Outcomes 
+All villagers receive noƟces on Ɵme 
+Reduced reliance on word-of-mouth communicaƟon 
+Improved informaƟon sharing within the village 
+Easy access to past noƟces 
+9. Project Timeline 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Week 
+ 
+AcƟvity 
+ 
+Week 1 
+ 
+Proposal and requirement analysis 
+ 
+Week 2 
+ 
+System design 
+ 
+Week 3 
+ 
+Database development 
+ 
+Week 4 
+ 
+System implementaƟon 
+ 
+Week 5 
+ 
+TesƟng and debugging 
+ 
+Week 6 
+ 
+Final documentaƟon and submission 
+ 10. Budget 
+Item Cost (UGX) 
+ 
+Internet 
+ 
+50,000 
+ 
+Electricity 
+ 
+30,000 
+ 
+PrinƟng & binding 
+ 
+40,000 
+ 
+StaƟonery 
+ 
+20,000 
+ 
+Miscellaneous 
+ 
+30,000 
+ 
+Total 
+ 
+170,000 UGX 
+ 
+ 
+11. Conclusion 
+The Village NoƟce System provides a direct soluƟon to the problem of poor communicaƟon in 
+villages. By centralizing noƟces and making them accessible to all residents, the system ensures 
+that no one misses important informaƟon. 
